@@ -1,15 +1,10 @@
-
 # Tuner installation
-
-A packaged deployment bundle is available for download 
-[[https://bitbucket.org/gabysbrain/tuner/downloads/Tuner_prod.zip|here]].
 
 ## File layout
 
 The Tuner deployment files consist of the following:
 
-{{{
-
+```
 .
 | -- run_tuner.bat
 | -- run_tuner.mac.sh
@@ -23,13 +18,13 @@ The Tuner deployment files consist of the following:
           | -- windows32/
           | -- windows64/
 
-}}}
+```
 
-* {{{ run_tuner.bat }}}: Tuner startup script for windows
-* {{{ run_tuner.mac.sh }}}: Tuner startup script for mac
-* {{{ run_tuner.linux.sh }}}: Tuner startup script for linux
-* {{{ Tuner-assembly-0.9.jar }}}: The one and only jar file needed
-* {{{ lib/opengl }}}: These contain the opengl linking libraries for 
+* `run_tuner.bat`: Tuner startup script for windows
+* `run_tuner.mac.sh`: Tuner startup script for mac
+* `run_tuner.linux.sh`: Tuner startup script for linux
+* `Tuner-assembly-0.9.jar`: The one and only jar file needed
+* `lib/opengl`: These contain the opengl linking libraries for 
   various architectures.  Make sure that java.library.path is pointing to 
   the right one.
 
@@ -56,13 +51,13 @@ automatically if it can't find them:
 
 Here are the steps to get Tuner running: 
 
-# install java 
-# install R (make sure you are using the 64-bit version) 
-# install the rJava R package. To do this type 
-  install.packages('rJava') at the R prompt. 
-# Open up the start_tuner.bat file and change R_HOME and JRI appropriately. 
-  JRI should end up in the same place relative to R_HOME. R_HOME should be 
-  something like {{{ C:\Program Files\R\R-2.14.0 }}} on windows.
+1. install java 
+2. install R (make sure you are using the 64-bit version) 
+3. install the rJava R package. To do this type 
+   `install.packages('rJava')` at the R prompt. 
+4. Open up the start_tuner.bat file and change R_HOME and JRI appropriately. 
+   JRI should end up in the same place relative to R_HOME. R_HOME should be 
+   something like `C:\Program Files\R\R-2.14.0` on windows.
 
 ## Usage
 
@@ -71,10 +66,7 @@ everything draws correctly then Tuner should be at least mostly working. Here
 is how to open an external project:
 
 1. Click the 'open other' button in the project viewer.
-   {{open_other_button.png}}
-2. to {{{test_data}}} and click on the {{{test_proj}}} directory.
-   Then click choose
-   {{open_test_project.png}}
-3. window such as the following should open
-   {{test_project_viewer.png}}
-
+   ![Open other button](https://github.com/torsneyt/tuner/wiki/images/open_other_button.png)
+2. Go to `test_data` and click on the `test_proj` directory.
+   Then click choose ![Open project dialog](https://github.com/torsneyt/tuner/wiki/images/open_test_project.png)
+3. window such as the following should open ![Project viewer example](https://github.com/torsneyt/tuner/wiki/images/test_project_viewer.png)
