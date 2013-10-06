@@ -8,9 +8,7 @@ measures. This is especially important in cases where one desires an optimum
 that is invariant to parameter settings (so things stay good over a wide range
 of parameter settings).
 
-{{overview.png|Main Tuner window}}
-
-----
+![Main Tuner window](https://github.com/torsneyt/tuner/wiki/images/overview.png)
 
 ## Starting points
 
