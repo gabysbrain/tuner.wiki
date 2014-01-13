@@ -10,14 +10,6 @@ The Tuner deployment files consist of the following:
 | -- run_tuner.mac.sh
 | -- run_tuner.linux.sh
 | -- Tuner-assembly-0.9.jar
-| -- lib/
-     | -- opengl/
-          | -- linux32/
-          | -- linux64/
-          | -- macosx/
-          | -- windows32/
-          | -- windows64/
-
 ```
 
 * `run_tuner.bat`: Tuner startup script for windows
@@ -31,33 +23,15 @@ The Tuner deployment files consist of the following:
 ## Run dependencies
 
 * Java (version 6 tested)
-* R (64-bit version) (2.13 and 2.14 tested)
-* rJava
 
-The startup scripts take care of setting the R_HOME environment variable,
-which is needed for rJava to work. They also take care up setting
-java.library.path to point to the linking opengl libraries and the jri linking
-library. They also start java with 2GB of heap space as the default is really
-too small to do anything.
-
-There are also a number of R packages Tuner uses, but it should install them
-automatically if it can't find them:
-
-* lhs
-* mlegp
-* labeling
+The startup scripts take care of setting up java with 2GB of heap space as the
+default is really too small to do anything.
 
 ## Installation
 
 Here are the steps to get Tuner running: 
 
-1. install java 
-2. install R (make sure you are using the 64-bit version) 
-3. install the rJava R package. To do this type 
-   `install.packages('rJava')` at the R prompt. 
-4. Open up the start_tuner.bat file and change R_HOME and JRI appropriately. 
-   JRI should end up in the same place relative to R_HOME. R_HOME should be 
-   something like `C:\Program Files\R\R-2.14.0` on windows.
+1. Ensure java is installed
 
 ## Usage
 
