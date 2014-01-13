@@ -1,46 +1,47 @@
 # Tuner installation
 
-## File layout
+## Requirements
 
-The Tuner deployment files consist of the following:
-
-```
-.
-| -- run_tuner.bat
-| -- run_tuner.mac.sh
-| -- run_tuner.linux.sh
-| -- Tuner-assembly-0.9.jar
-```
-
-* `run_tuner.bat`: Tuner startup script for windows
-* `run_tuner.mac.sh`: Tuner startup script for mac
-* `run_tuner.linux.sh`: Tuner startup script for linux
-* `Tuner-assembly-0.9.jar`: The one and only jar file needed
-* `lib/opengl`: These contain the opengl linking libraries for 
-  various architectures.  Make sure that java.library.path is pointing to 
-  the right one.
-
-## Run dependencies
-
-* Java (version 6 tested)
-
-The startup scripts take care of setting up java with 2GB of heap space as the
-default is really too small to do anything.
+Tuner requires Java (version 6 and 7 tested).
 
 ## Installation
 
-Here are the steps to get Tuner running: 
+A tar.gz file of the Tuner package is located 
+[here](https://github.com/gabysbrain/tuner/releases/download/v0.10.0/Tuner-0.10.0.tar.gz).
+Download this and unpack it.  There is a `Makefile` within the archive that 
+will install Tuner and its associated files to `~/local`.
 
-1. Ensure java is installed
+    tar xzf Tuner-0.10.0.tar.gz
+    cd Tuner-0.10.0
+    make install
+
+If you would like to install Tuner somewhere else then you can run
+
+    make install PREFIX="/usr/local"
 
 ## Usage
 
-There is a pre-built project for testing purposes. If you can open it and
-everything draws correctly then Tuner should be at least mostly working. Here
+To run Tuner there is a shell script, `bin/tuner` (for Unix/Mac) and
+`bin/tuner.bat` (for Windows).
+The startup scripts take care of set up java with 6GB of heap space as the
+default is really too small to do anything.  You can adjust this using
+the `JAVA_OPTS` environment variable.
+
+There is a pre-built project for testing purposes that you can download
+[here](https://raw.github.com/gabysbrain/tuner/master/test_data/test_proj.tar.gz).
+Unpack this file somewhere. If you can open it and
+everything draws correctly then Tuner should be at least mostly working.  Here
 is how to open an external project:
 
-1. Click the 'open other' button in the project viewer.
-   ![Open other button](https://github.com/torsneyt/tuner/wiki/images/open_other_button.png)
-2. Go to `test_data` and click on the `test_proj` directory.
-   Then click choose ![Open project dialog](https://github.com/torsneyt/tuner/wiki/images/open_test_project.png)
-3. window such as the following should open ![Project viewer example](https://github.com/torsneyt/tuner/wiki/images/test_project_viewer.png)
+1. Click on the 'open other' button in the project browser
+   ![](https://raw.github.com/gabysbrain/tuner/master/doc/images/open_other_button.png)
+
+2. Navigate to test_data and click on the test_proj directory.  Then click
+   choose
+   ![](https://raw.github.com/gabysbrain/tuner/master/doc/images/open_test_project.png)
+
+3. A window such as the following should open
+   ![](https://raw.github.com/gabysbrain/tuner/master/doc/images/test_project_viewer.png)
+
+
+
