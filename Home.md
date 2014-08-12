@@ -19,6 +19,8 @@ Here are some helpful starting points for Tuner
   input/output csv files
 * [[SamplingScript]] describes how to write the interface between Tuner and 
   your computer algorithm code.
+* [[ImportSamples]] describes how to start a new Tuner project using
+  samples that have already been run through a simulation
 * [[ProjectFile]] describes the various files Tuner puts in every 
   project directory.
 
