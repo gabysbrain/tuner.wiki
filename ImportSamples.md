@@ -19,7 +19,7 @@ file contains 120 samples of the 4D spherical function.  The inputs are
 labeled `x1` through `x4` and the function value is in the column `y`.
 
 1. Click on the 'New Project' button in the project browser
-   ![](new_project_selection.png)
+   ![](images/new_project_selection.png)
 2. Fill out the dialog box as shown.  It is important that the input names
    and ranges match those in the csv file.
    ![](spherical_function_info.png)
