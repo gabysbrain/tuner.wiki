@@ -3,7 +3,7 @@
 Tuner is an application for finding optimal parameter settings for complex
 algorithms. It supports sampling, resampling, and optimizing within a
 high-dimensional parameter space. It also allows the user to visually see the
-stability of certaint parameter settings with respect to the objective
+stability of certain parameter settings with respect to the objective
 measures. This is especially important in cases where one desires an optimum
 that is invariant to parameter settings (so things stay good over a wide range
 of parameter settings).
